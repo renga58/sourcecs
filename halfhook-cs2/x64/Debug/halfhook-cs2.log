@@ -1,0 +1,1091 @@
+﻿  Modül bağımlılıkları için kaynaklar taranıyor...
+  record.cpp
+  skins.cpp
+  antiaim.cpp
+  ragebot.cpp
+  animations.cpp
+  camera.cpp
+  setup.cpp
+  legitbot.cpp
+  subtick.cpp
+  chams.cpp
+  prediction.cpp
+  wall.cpp
+  player.cpp
+  grenade.cpp
+  radar.cpp
+  effects.cpp
+  preview.cpp
+  proccess.cpp
+  world.cpp
+  hitsound.cpp
+  core.cpp
+  log.cpp
+  DXT5Decoder.cpp
+  VTexParser.cpp
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\visuals\radar\radar.cpp(13,10): fatal error C1083: ierme dosyas² a²lam²yor: 'D3DX11tex.h': No such file or directory
+C:\Users\ahmet\OneDrive\Desktop\cs2\deps\imgui\imgui_edited.hpp(5,10): fatal error C1083: ierme dosyas² a²lam²yor: 'D3DX11tex.h': No such file or directory
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\visuals\radar\radar.cpp(13,10): error C1083: içerme dosyası açılamıyor: 'D3DX11tex.h': No such file or directory
+C:\Users\ahmet\OneDrive\Desktop\cs2\deps\imgui\imgui_edited.hpp(5,10): error C1083: içerme dosyası açılamıyor: 'D3DX11tex.h': No such file or directory
+  matrix.cpp
+  qangle.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(503,5): warning MSB8074: halfhook-cs2\x64\Debug\preview.cpp.module.json Modül Bağımlılıkları dosyası okunamıyor. '' ad alanından 'root' öğesi bekleniyor.. Karşılaşılan: 'None' adı: '', ad alanı: ''.  Derleme sırası yanlış olabilir.
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(503,5): warning MSB8074: halfhook-cs2\x64\Debug\radar.cpp.module.json Modül Bağımlılıkları dosyası okunamıyor. '' ad alanından 'root' öğesi bekleniyor.. Karşılaşılan: 'None' adı: '', ad alanı: ''.  Derleme sırası yanlış olabilir.
+  Derleniyor...
+  record.cpp
+  prediction.cpp
+  subtick.cpp
+  chams.cpp
+  antiaim.cpp
+  ragebot.cpp
+  skins.cpp
+  wall.cpp
+  animations.cpp
+  legitbot.cpp
+  setup.cpp
+  camera.cpp
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\subtick\subtick.cpp(43,11): error C2027: tanımsız 'C_CSGameRules' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,55): error C2065: 'C_EconItemView': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,70): error C2059: sözdizimi hatası: ','
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\include\array(572,9): error C2079: 'std::array<bone_data,1024>::_Elems' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C2079: 'c_bone::matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C2079: 'c_lagrecord::matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C2079: 'c_lagrecord::backup_matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(26,26): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(27,27): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(28,33): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(20,19): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(21,7): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(24,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(25,7): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(28,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(29,7): error C3536: 'skeleton': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(35,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(36,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(37,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(40,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(41,25): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(44,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(50,19): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(51,7): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(54,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(55,7): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(58,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(59,7): error C3536: 'skeleton': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(66,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(67,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(68,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(71,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(72,27): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(75,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(80,25): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(82,6): error C3536: 'bone_count': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(83,69): error C2027: tanımsız 'bone_data' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(83,3): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(88,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(89,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(90,18): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(93,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(94,25): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(97,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(100,67): error C2027: tanımsız 'bone_data' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(100,3): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(109,2): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(109,18): error C2065: 'gameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(109,34): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(110,7): error C2065: 'gameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(112,32): error C2065: 'gameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.cpp(112,32): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,43): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,50): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,55): error C2065: 'C_EconItemView': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,37): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,52): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(17,36): error C2039: 'get_net_channel2': bir 'CNetworkGameClient' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(19,7): error C3536: 'netChan': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(34,10): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(34,49): error C2027: tanımsız 'C_CSGameRules' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(37,26): error C2027: tanımsız 'IEngineClient' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(38,7): error C3536: 'client_info': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(42,7): error C3536: 'networked_data': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(49,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(50,7): error C3536: 'movement': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(53,25): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(54,7): error C3536: 'wep_services': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(59,2): error C2065: 'movement_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(74,27): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(75,31): error C2027: tanımsız 'CCSPlayerController' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(76,28): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(80,35): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(80,75): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(80,121): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(85,30): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(88,30): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(88,70): error C3536: 'active_weapon': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(122,9): error C2064: terim 2 bağımsız değişken alan bir işlev olarak değerlendirilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(123,5): error C2027: tanımsız 'CCSPlayerController' türü kullanıldı
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\include\array(572,9): error C2079: 'std::array<bone_data,1024>::_Elems' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C2079: 'c_bone::matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C2079: 'c_lagrecord::matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C2079: 'c_lagrecord::backup_matrix_' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(137,34): error C2027: tanımsız 'IEngineClient' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(140,25): error C2065: 'movement_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(140,46): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(140,102): error C2027: tanımsız 'C_CSGameRules' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(148,27): error C2065: 'movement_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(149,5): error C2027: tanımsız 'CCSPlayerController' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.cpp(161,5): error C2027: tanımsız 'CCSPlayerController' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(43,13): error C3646: 'm_bone_data': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(43,24): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(43,29): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(53,13): error C3646: 'm_bone_data_backup': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(53,31): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(53,36): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(66,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(69,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(70,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(73,29): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(74,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(77,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(78,9): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(86,17): error C2440: '=': 'int' - 'CSkeletonInstance *' dönüşümü yapılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(88,16): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(89,4): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(89,28): error C2065: 'FLAG_ALL_BONE_FLAGS': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(91,16): error C2065: 'm_bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(91,81): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(93,24): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(96,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(103,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(106,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(107,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(111,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(114,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(116,16): error C2065: 'm_bone_data_backup': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(116,88): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(118,61): error C2065: 'm_bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(118,81): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(118,9): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(125,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(128,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(129,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(133,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(136,61): error C2065: 'm_bone_data_backup': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(136,88): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(136,9): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(202,10): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(202,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(202,25): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(210,12): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(210,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(210,26): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(495,21): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\legitbot\legitbot.h(495,27): error C3861: 'WorldToScreen': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,43): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,50): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,10): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,25): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,13): error C3646: 'm_bone_data': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,24): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,29): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,13): error C3646: 'm_bone_data_backup': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,31): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,36): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(62,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(65,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(66,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(69,29): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(70,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(73,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(74,9): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(82,17): error C2440: '=': 'int' - 'CSkeletonInstance *' dönüşümü yapılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,4): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,28): error C2065: 'FLAG_ALL_BONE_FLAGS': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,16): error C2065: 'm_bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,81): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(89,24): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(89,24): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,55): error C2065: 'C_EconItemView': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(67,39): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(94,51): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(94,82): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(94,118): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(95,17): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(94,27): error C2661: 'autowall::c_auto_wall::FireBullet::handle_bullet_data_t::handle_bullet_data_t': hiçbir aşırı yüklenmiş işlev 2 bağımsız değişken almaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(99,54): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(101,31): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(121,17): error C3536: 'flMaxRange': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(131,48): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(137,55): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(137,91): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(138,93): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(138,128): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(138,21): error C2660: 'autowall::c_auto_wall::ScaleDamage2': işlev 3 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(164,31): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(165,14): error C3536: 'WeaponServices': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(185,36): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(186,42): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(186,21): error C2737: 'flBodyDamageScale': const nesnesinin başlatılması gerekiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(188,13): error C3536: 'bHeavyArmor': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(192,14): error C2065: 'HITGROUP_HEAD': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(192,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(195,14): error C2065: 'HITGROUP_CHEST': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(195,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(196,14): error C2065: 'HITGROUP_LEFTARM': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(196,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(198,14): error C2065: 'HITGROUP_RIGHTARM': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(198,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(199,14): error C2065: 'HITGROUP_NECK': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(199,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(202,14): error C2065: 'HITGROUP_STOMACH': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(202,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(205,14): error C2065: 'HITGROUP_LEFTLEG': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(205,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(206,14): error C2065: 'HITGROUP_RIGHTLEG': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(206,14): error C2131: ifade sabit olarak değerlendirilmedi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(213,13): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(217,32): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(217,23): error C2737: 'iArmor': const nesnesinin başlatılması gerekiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(192,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(195,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(196,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(198,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(199,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(202,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(205,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\autowall\wall.cpp(206,14): error C2051: case ifadesi sabit değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.h(220,20): error C2065: 'EconItem_t': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.h(220,13): error C2923: 'std::vector': 'EconItem_t' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.h(220,13): error C2976: 'std::vector': çok az sayıda şablon bağımsız değişkeni var
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.h(220,32): error C2641: 'std::vector' için şablon bağımsız değişkenleri çıkarılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(12,20): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(16,20): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(21,22): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(13,49): error C2065: 'owner': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(13,56): error C2065: 'pObject': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(13,65): error C2065: 'eEvent': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(17,49): error C2065: 'owner': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(17,56): error C2065: 'pObject': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(17,65): error C2065: 'eEvent': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(22,49): error C2065: 'owner': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(22,56): error C2065: 'pObject': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\inventory_manager.h(40,34): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(58,20): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(60,22): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(60,68): error C2027: tanımsız 'CCSWeaponBaseVData' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(84,16): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(84,8): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(84,20): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(84,39): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(84,40): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(94,10): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(94,44): error C2065: 'FL_ONGROUND': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(105,10): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(105,16): error C3861: 'normalize_yaw': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(133,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(134,17): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(135,26): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(135,15): error C2737: 'friction': const nesnesinin başlatılması gerekiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(158,25): error C3861: 'M_RAD2DEG': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(171,12): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(171,24): error C3861: 'M_RAD2DEG': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(171,18): error C3861: 'Clamp': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(173,35): error C2144: sözdizimi hatası: 'float' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(173,27): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(173,35): error C2062: 'float' türü beklenmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(173,67): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(177,31): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(177,37): error C3861: 'normalize_yaw': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(181,22): error C3861: 'M_DEG2RAD': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(189,30): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(189,36): error C3861: 'Clamp': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(191,27): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(191,33): error C3861: 'Clamp': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(220,75): error C3536: 'correct': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(225,36): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(225,42): error C3861: 'normalize_yaw': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(253,35): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(253,41): error C3861: 'normalize_yaw': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(254,16): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(254,8): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(254,20): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(254,44): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(254,45): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(285,16): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(285,8): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(285,20): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(285,39): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(285,40): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(293,7): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(293,33): error C2065: 'FL_ONGROUND': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(299,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(299,15): error C2737: 'speed': const nesnesinin başlatılması gerekiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(305,60): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(306,62): error C3536: 'lastMoveInputsPtr': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(306,60): error C2100: 'int' türündeki bir işlenene başvurulamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(307,15): error C3861: 'M_DEG2RAD': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(308,23): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(308,21): error C2530: 'vecVelocity': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(309,40): error C3536: 'vecVelocity': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(309,34): error C2661: 'atan2': hiçbir aşırı yüklenmiş işlev 1 bağımsız değişken almaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\movement\setup.cpp(309,34): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(18,43): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,28): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\prediction\prediction.h(28,50): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,10): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,25): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,13): error C2079: 'ragebot::anim_record_t::m_bone_data' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,13): error C2079: 'ragebot::anim_record_t::m_bone_data_backup' tanımsız struct 'bone_data' kullanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(62,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(65,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(66,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(69,29): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(70,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(73,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(74,9): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(82,17): error C2440: '=': 'int' - 'CSkeletonInstance *' dönüşümü yapılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,4): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,28): error C2065: 'FLAG_ALL_BONE_FLAGS': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,74): error C2027: tanımsız 'bone_data' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,9): error C2660: 'memcpy': işlev 1 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(89,24): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(92,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(99,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(102,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(103,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(103,9): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,37): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,52): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,10): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(29,25): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,13): error C3646: 'm_bone_data': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,24): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(43,29): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,13): error C3646: 'm_bone_data_backup': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,31): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(44,36): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(62,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(65,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(66,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(69,29): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(70,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(73,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(74,9): error C3536: 'collision': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(82,17): error C2440: '=': 'int' - 'CSkeletonInstance *' dönüşümü yapılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,4): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(85,28): error C2065: 'FLAG_ALL_BONE_FLAGS': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,16): error C2065: 'm_bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(87,81): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(89,24): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(92,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(99,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(102,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(103,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(107,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(110,16): error C2065: 'm_bone_data_backup': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(110,88): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(112,61): error C2065: 'm_bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(112,81): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(112,9): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(119,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(122,22): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(123,9): error C3536: 'scene_node': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(127,9): error C3536: 'skeleton_instance': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(130,61): error C2065: 'm_bone_data_backup': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(130,88): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(130,9): error C2660: 'memcpy': işlev 2 bağımsız değişken almıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(441,39): error C2061: sözdizimi hatası: tanımlayıcı 'bone_data'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(484,21): error C2653: 'math': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\ragebot\ragebot.h(484,27): error C3861: 'WorldToScreen': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,13): error C2065: 'EconItem_t': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,6): error C2923: 'std::vector': 'EconItem_t' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,6): error C2976: 'std::vector': çok az sayıda şablon bağımsız değişkeni var
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,25): error C2641: 'std::vector' için şablon bağımsız değişkenleri çıkarılamıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,25): error C2783: 'std::vector<_Ty,_Alloc> std::vector(void) noexcept(<expr>)': şablon bağımsız değişkeni ('_Ty' için) anlaşılamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(29,25): error C2780: 'std::vector<_Ty,_Alloc> std::vector(std::vector<_Ty,_Alloc>)': 1 bağımsız değişken bekleniyor - 0 sağlandı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(132,5): error C2065: 'CEconItemSchema': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(132,22): error C2065: 'pItemSchema': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(132,41): error C2027: tanımsız 'ISource2Client' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(133,10): error C2065: 'pItemSchema': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(136,43): error C2065: 'pItemSchema': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(161,13): error C2027: tanımsız 'C_EconItemView' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(173,15): error C2027: tanımsız 'IEngineClient' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(180,44): error C2027: tanımsız 'CCSPlayerController' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(180,44): error C3861: 'Get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(188,10): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(188,38): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(191,10): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(194,32): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(195,10): error C3536: 'view_model_services': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(198,59): error C2065: 'C_CSGOViewModel': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(198,55): error C2672: 'CGameEntitySystem::Get': eşleşen aşırı yüklenmiş işlev bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(199,10): error C3536: 'view_model': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(202,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(202,77): error C2065: 'WEAPONTYPE_KNIFE': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(205,20): error C2737: 'steam_id': const nesnesinin başlatılması gerekiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(212,14): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(216,25): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,13): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,59): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,102): error C2065: 'WEAPONTYPE_GRENADE': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,124): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,167): error C2065: 'WEAPONTYPE_C4': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,184): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(220,227): error C2065: 'WEAPONTYPE_EQUIPMENT': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(221,16): error C2027: tanımsız 'CCSWeaponBase' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(221,59): error C2065: 'WEAPONTYPE_STACKABLEITEM': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\skins\skins.cpp(221,59): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,14): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,8): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(50,36): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,15): error C2065: 'bone_data': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,9): error C2923: 'std::array': 'bone_data' geçerli bir şablon tür bağımsız değişkeni değil ('_Ty' parametresi için)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(69,37): error C3000: 'std::array': sınıf şablonunun kullanılması için şablon bağımsız değişken listesi gerekiyor. Statik olmayan veri üyesinde bağımsız değişken çıkarsamaya izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,9): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,3): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(120,16): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(127,21): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,24): error C2027: tanımsız 'CSkeletonInstance' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(133,22): error C2530: 'model_state': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,10): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(134,18): error C3536: 'model_state': başlatılmadan önce kullanılamaz
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(135,15): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(140,24): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,18): error C2039: 'model': bir 'record::c_lag_entity' üyesi değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,45): error C2653: 'bone_flags': bir sınıf veya ad alanı adı değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(161,57): error C2065: 'FLAG_HITBOX': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(170,15): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(194,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,12): error C3646: 'matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,19): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(202,24): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,12): error C3646: 'backup_matrix_': bilinmeyen geçersiz kılma belirticisi
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,26): error C2143: sözdizimi hatası: ',' eksik ('[' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\backtrack\record.h(204,31): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,55): error C2065: 'C_EconItemView': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,37): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(227,52): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(414,9): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(417,9): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(425,10): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(425,41): error C2027: tanımsız 'CBaseEntity' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(432,28): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(432,20): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(432,28): error C2144: sözdizimi hatası: 'bool' öncesinde ';' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(432,32): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(432,59): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(436,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(439,9): error C2027: tanımsız 'CCSPlayerPawn' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(591,15): error C2027: tanımsız 'IEngineClient' türü kullanıldı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,40): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,32): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,44): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,64): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,65): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(636,67): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(638,28): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(638,20): error C3861: 'cfg_get': tanımlayıcı bulunamadı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(638,28): error C2144: sözdizimi hatası: 'bool' öncesinde ';' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(638,32): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(638,52): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(646,21): error C2144: sözdizimi hatası: 'bool' öncesinde ')' olmalıdır
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\chams\chams.cpp(646,21): error C1003: hata sayısı 100 taneyi aştı; derleme durduruluyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(32,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(33,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(81,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(82,2): error C2334: '{' öncesinde beklenmeyen belirteçler; görünen işlev gövdesi atlanıyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,17): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,2): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\sdk\interfaces\network.h(144,34): error C2238: ';' öncesinde beklenmeyen belirteçler
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(26,26): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(27,27): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.h(28,33): error C2061: sözdizimi hatası: tanımlayıcı 'CBaseAnimGraph'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,33): error C2065: 'CCSPlayer_CameraServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(40,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(48,47): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(49,50): error C2061: sözdizimi hatası: tanımlayıcı 'CEntityInstance'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,18): error C2182: 'hkGlowObject': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,31): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(61,46): error C2065: 'glow': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,18): error C2182: 'hkRunCommand': bu 'void' kullanımı geçerli değil
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,31): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,59): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,73): error C2065: 'cmd': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(64,63): error C2275: 'CUserCmd': tür yerine bir ifade bekleniyordu
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,35): error C2065: 'C_SmokeGrenadeProjectile': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(70,61): error C2065: 'smoke': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,39): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(145,54): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,35): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,84): error C2061: sözdizimi hatası: tanımlayıcı 'SOID_t'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(146,50): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,44): error C2065: 'CGameSceneNode': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(149,59): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,42): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(158,69): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,43): error C2065: 'CCSPlayer_MovementServices': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(159,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,27): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,52): error C2065: 'CBasePlayerWeapon': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(182,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,49): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(200,63): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,48): error C2065: 'CGlowProperty': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(201,62): error C2059: sözdizimi hatası: ')'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,21): error C2143: sözdizimi hatası: ';' eksik ('*' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,9): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(208,36): error C4430: tür belirticisi eksik - int varsayıldı. Not: C++ varsayılan int desteği içermez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(209,65): error C2061: sözdizimi hatası: tanımlayıcı 'CHitBoxSets'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,26): error C2165: 'sol taraf değiştirici': veri işaretçileri değiştirilemez
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,55): error C2065: 'C_EconItemView': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\utils\hook\hooks.h(226,70): error C2059: sözdizimi hatası: ','
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(13,32): error C2761: 'void animations::c_animations::set_playback_rate(void)': üyenin yeniden bildirilmesine izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(13,50): error C2065: 'CBaseAnimGraph': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(13,66): error C2065: 'base_anim_graph': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(13,83): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(15,1): error C2059: sözdizimi hatası: '}'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(15,1): error C2143: sözdizimi hatası: ';' eksik ('}' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(74,85): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(74,85): error C2447: '{': işlev üstbilgisi eksik (eski tarzda biçimsel liste mi?)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(113,34): error C2761: 'float animations::c_animations::get_finished_cycle_rate(void)': üyenin yeniden bildirilmesine izin verilmiyor
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(113,58): error C2065: 'CBaseAnimGraph': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(113,74): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(113,78): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(116,13): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(116,11): error C2530: 'v3': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(117,13): error C2065: 'a1': bildirimi yapılmamış tanımlayıcı
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(117,11): error C2530: 'v5': başvuruların başlatılması gerekir
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(120,2): error C2059: sözdizimi hatası: 'if'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(120,10): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(120,10): error C2447: '{': işlev üstbilgisi eksik (eski tarzda biçimsel liste mi?)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(126,2): error C2059: sözdizimi hatası: 'if'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(126,26): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(126,26): error C2447: '{': işlev üstbilgisi eksik (eski tarzda biçimsel liste mi?)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(132,2): error C2059: sözdizimi hatası: 'else'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(132,7): error C2143: sözdizimi hatası: ';' eksik ('{' öncesinde)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(132,7): error C2447: '{': işlev üstbilgisi eksik (eski tarzda biçimsel liste mi?)
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(137,1): error C2059: sözdizimi hatası: '}'
+C:\Users\ahmet\OneDrive\Desktop\cs2\core\cheats\animations\animations.cpp(137,1): error C2143: sözdizimi hatası: ';' eksik ('}' öncesinde)

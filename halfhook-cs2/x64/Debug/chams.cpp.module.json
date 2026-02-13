@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "halfhook-cs2\\x64\\Debug\\chams.obj",
+            "outputs": [
+                "C:\\Users\\ahmet\\OneDrive\\Desktop\\cs2\\halfhook-cs2\\x64\\Debug\\vc143.pdb",
+                "halfhook-cs2\\x64\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
